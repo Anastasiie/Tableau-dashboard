@@ -49,3 +49,17 @@
 ## 📢 Автор
 
 Навчальний проєкт, створений з метою практичного освоєння інструментів аналізу та візуалізації даних.
+
+## 🖼 Project Preview
+
+![BikeShare Dashboard](images/Dashboard.png)
+
+### Visualizations
+
+![User Analysis](images/User_Analysis_Gender.png)
+
+![User Analysis](images/User_Analysis_Subscribers.png)
+
+![Stations Map](images/Stations_Map.png)
+
+![Rides Analysis](images/Rides_Analysis.png)
